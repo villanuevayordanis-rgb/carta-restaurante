@@ -8,27 +8,35 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#0b2a5b;--ink:#0b2a5b;--muted:#4d6082;--marble:#f6f8fb;
+:root{--navy:#0b2a5b;--ink:#0b2a5b;--muted:#4d6082;--marble:#f4f7fb;
 --cinzel:"Cinzel",Georgia,"Times New Roman",serif;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
 color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
 html{background:var(--marble);scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
 body{margin:0;color:var(--ink);font:400 16px/1.55 var(--sans);background-color:var(--marble);
-background-image:url("marmol.jpg"),
-url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='a' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.0035 0.006' numOctaves='6' seed='21' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .27 0 0 0 0 .35 0 0 0 0 .52 -14 0 0 0 3.3'/%3E%3C/filter%3E%3Cfilter id='b' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.007 0.004' numOctaves='5' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .54 0 0 0 0 .70 -18 0 0 0 3.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)' opacity='.6'/%3E%3Crect width='100%25' height='100%25' filter='url(%23b)' opacity='.3'/%3E%3C/svg%3E"),
-url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='1200'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0025 0.0035' numOctaves='5' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .62 0 0 0 0 .72 0 0 0 0 .88 .9 0 0 0 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' fill='%23f8fafc'/%3E%3Crect width='100%25' height='100%25' filter='url(%23c)' opacity='.5'/%3E%3C/svg%3E");
-background-size:cover,900px 900px,1200px 1200px}
+background-image:
+linear-gradient(118deg,transparent 0 28%,rgba(110,140,190,.20) 28.2%,transparent 28.7% 100%),
+linear-gradient(64deg,transparent 0 58%,rgba(100,132,186,.16) 58.15%,transparent 58.6% 100%),
+linear-gradient(142deg,transparent 0 11%,rgba(140,168,212,.18) 11.2%,transparent 11.6% 100%),
+linear-gradient(80deg,transparent 0 84%,rgba(120,150,200,.12) 84.1%,transparent 84.5% 100%),
+radial-gradient(ellipse at 18% 12%,rgba(186,205,234,.55),transparent 55%),
+radial-gradient(ellipse at 82% 45%,rgba(198,213,238,.55),transparent 60%),
+radial-gradient(ellipse at 25% 80%,rgba(184,202,232,.45),transparent 55%),
+radial-gradient(ellipse at 85% 95%,rgba(196,211,237,.5),transparent 55%)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#2c190b;z-index:10}
-.wood{background-color:#5a3418;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.30' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .13 0 0 0 0 .06 0 0 0 0 .02 0 0 0 -1.5 1.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' fill='%236b4120'/%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");color:#fff}
+.wood{background-color:#5e3719;background-image:
+repeating-linear-gradient(180deg,rgba(0,0,0,.13) 0 1px,transparent 1px 6px),
+repeating-linear-gradient(180deg,rgba(255,220,170,.05) 0 2px,transparent 2px 11px),
+linear-gradient(90deg,#4f2d14,#6b4120 35%,#5a3418 65%,#6f4524);color:#fff}
 header{text-align:center;padding:38px 24px 30px;border-bottom:3px solid #c8d6ec}
-.logo{width:128px;height:128px;display:block;margin:0 auto 16px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.5))}
+.logo{width:128px;height:128px;display:block;margin:0 auto 16px}
 h1{font:600 clamp(2rem,10vw,3.1rem)/1.05 var(--cinzel);letter-spacing:.2em;margin:0;text-indent:.2em}
 header p{font:italic 500 1.25rem var(--serif);color:#d7e4f7;margin:12px 0 0}
 .soc{display:flex;gap:12px;justify-content:center;margin-top:20px}
 .soc a,.mini{display:flex;align-items:center;justify-content:center;border-radius:50%;text-decoration:none}
 .soc a{width:44px;height:44px;border:1px solid rgba(255,255,255,.7);color:#fff;background:rgba(255,255,255,.08)}
 .mini{width:36px;height:36px;border:1px solid rgba(11,42,91,.45);color:var(--navy);flex:none}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navy);box-shadow:0 2px 10px rgba(11,42,91,.35)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navy)}
 .tabs{display:flex;gap:26px;overflow-x:auto;padding:0 24px;max-width:640px;margin:0 auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:#b9cbe8;font:500 .95rem var(--sans);padding:15px 0 13px;cursor:pointer}
@@ -49,7 +57,7 @@ h3{font:600 1.4rem/1.2 var(--serif);margin:0;color:var(--navy)}
 .dish p{margin:4px 0 0;color:var(--muted);font:italic 500 1.06rem/1.4 var(--serif);max-width:46ch}
 footer{text-align:center;padding:30px 24px 96px;border-top:3px solid #c8d6ec;font-size:.88rem;color:#e6edf8}
 footer b{display:block;font:600 1rem var(--cinzel);letter-spacing:.2em;margin-bottom:6px}
-.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(0,0,0,.35);z-index:20}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;z-index:20}
 </style>
 </head>
 <body>
@@ -134,10 +142,10 @@ var MENU=[
 function el(t,c,x){var o=document.createElement(t);if(c)o.className=c;if(x!=null)o.textContent=x;return o}
 var WA="https://wa.me/"+PHONE+"?text="+encodeURIComponent("Hola, quiero hacer un pedido en Playa Azul");
 var P={
- wa:'<path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.8.8c-1-.4-2-1.400-2.400-2.400l.8-.8-1-2z"/>',
- fb:'<path fill="currentColor" stroke="none" d="M13.5 21v-8h2.7l.5-3.200h-3.200V7.800c0-.9.3-1.600 1.700-1.600h1.600V3.400c-.3 0-1.300-.1-2.400-.1-2.400 0-4 1.500-4 4.100v2.400H7.500V13h2.900v8z"/>',
- ig:'<rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r=".9" fill="currentColor" stroke="none"/>',
- tt:'<path d="M14 3.500v11a3.800 3.800 0 1 1-3.800-3.800"/><path d="M14 3.500c.4 2.600 2.200 4.300 4.800 4.500"/>'};
+ wa:'<path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-.8.8c-1-.4-2-1.4-2.4-2.4l.8-.8-1-2z"/>',
+ fb:'<path fill="currentColor" stroke="none" d="M13.5 21v-8h2.7l.5-3.2h-3.2V7.8c0-.9.3-1.6 1.7-1.6h1.6V3.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.4H7.5V13h2.9v8z"/>',
+ ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/>',
+ tt:'<path d="M14 3.5v11a3.8 3.8 0 1 1-3.8-3.8"/><path d="M14 3.5c.4 2.6 2.2 4.3 4.8 4.5"/>'};
 function ico(n,s){return '<svg viewBox="0 0 24 24" width="'+(s||22)+'" height="'+(s||22)+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+P[n]+'</svg>'}
 function soc(){return [["wa",WA,"WhatsApp"],["fb",FB,"Facebook"],["ig",IG,"Instagram"],["tt",TT,"TikTok"]].map(function(a){return '<a href="'+a[1]+'" target="_blank" rel="noopener" aria-label="'+a[2]+'">'+ico(a[0])+'</a>'}).join("")}
 document.getElementById("soc1").innerHTML=soc();
@@ -148,17 +156,17 @@ document.getElementById("logo").innerHTML=
 '<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c4f9c"/><stop offset="1" stop-color="#0b2a5b"/></linearGradient>'+
 '<clipPath id="cc"><circle cx="60" cy="60" r="50"/></clipPath></defs>'+
 '<circle cx="60" cy="60" r="57" fill="#ffffff" stroke="#0b2a5b" stroke-width="3"/>'+
-'<circle cx="60" cy="60" r="52.500" fill="none" stroke="#c9a24b" stroke-width="1"/>'+
+'<circle cx="60" cy="60" r="52.5" fill="none" stroke="#c9a24b" stroke-width="1"/>'+
 '<g clip-path="url(#cc)"><rect x="0" y="86" width="120" height="40" fill="#dce7f6"/>'+
 '<path d="M0 88q10-6 20 0t20 0t20 0t20 0t20 0t20 0" fill="none" stroke="#7fa6dc" stroke-width="2"/>'+
 '<path d="M0 98q10-6 20 0t20 0t20 0t20 0t20 0t20 0" fill="none" stroke="#7fa6dc" stroke-width="1.5" opacity=".7"/>'+
 '<g transform="rotate(-8 60 60)">'+
-'<path d="M10 64C20 54 38 47 60 46C76 45.500 89 51 98 57L114 40C108 49 106 56 107 60C108 65 110 69 113 76L98 66C86 71 64 76 44 75C28 74 16 70 10 64Z" fill="url(#sg)"/>'+
+'<path d="M10 64C20 54 38 47 60 46C76 45.5 89 51 98 57L114 40C108 49 106 56 107 60C108 65 110 69 113 76L98 66C86 71 64 76 44 75C28 74 16 70 10 64Z" fill="url(#sg)"/>'+
 '<path d="M57 47C60 38 65 30 72 23C71 33 74 42 80 49Z" fill="url(#sg)"/>'+
 '<path d="M52 70C50 79 45 86 38 92C51 90 61 83 67 73Z" fill="url(#sg)"/>'+
 '<path d="M12 65C26 71 44 74 62 73C76 72 88 68 98 64L98 61C86 66 66 70 46 70C32 69 20 68 12 65Z" fill="#dce7f6"/>'+
-'<circle cx="25" cy="60.500" r="1.700" fill="#fff"/>'+
-'<path d="M38 57q3 5 0 10M43 56q3 5 0 11M48 56q3 5 0 11" stroke="#7fa6dc" stroke-width="1.300" fill="none" stroke-linecap="round"/></g></g></svg>';
+'<circle cx="25" cy="60.5" r="1.7" fill="#fff"/>'+
+'<path d="M38 57q3 5 0 10M43 56q3 5 0 11M48 56q3 5 0 11" stroke="#7fa6dc" stroke-width="1.3" fill="none" stroke-linecap="round"/></g></g></svg>';
 var ORN='<svg class="orn" viewBox="0 0 90 10" aria-hidden="true"><path d="M0 5h34M56 5h34" stroke="#0b2a5b" stroke-width="1" opacity=".5"/><path d="M45 0l5 5-5 5-5-5z" fill="#0b2a5b"/></svg>';
 var menu=document.getElementById("menu"),tabs=document.getElementById("tabs");
 MENU.forEach(function(cat,i){
