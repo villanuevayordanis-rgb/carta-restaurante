@@ -30,7 +30,7 @@
   --accent:#6fcf97; --price:#f2b552; --chip:#1f2b22; --chip-on:#eef3ee; --chip-on-ink:#101612;
   color-scheme:dark;
 }
-html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
@@ -57,7 +57,6 @@ h3{font-family:var(--head);font-weight:700;font-size:1.18rem;margin:0;line-heigh
 .info p{margin:6px 0 0;color:var(--muted);font-size:.95rem}
 footer{max-width:680px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:.85rem}
 @media (min-width:640px){.grid{grid-template-columns:1fr 1fr}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -103,21 +102,24 @@ MENU.forEach(function(cat,i){
   s.appendChild(g);menu.appendChild(s);
   var b=el("button","chip",cat.name);b.type="button";b.dataset.t=s.id;
   if(i===0)b.setAttribute("aria-current","true");
-  b.onclick=function(){document.getElementById(s.id).scrollIntoView()};
+  b.onclick=function(){document.getElementById(s.id).scrollIntoView({behavior:"smooth"})};
   chips.appendChild(b);
 });
-var secs=[].slice.call(document.querySelectorAll("section"));
+var secs=[].slice.call(document.querySelectorAll("section")),last="";
 function mark(){
   var y=window.scrollY+120,cur=secs[0].id;
   secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id});
+  if(cur===last)return;
+  last=cur;
   [].forEach.call(chips.children,function(b){
-    var on=b.dataset.t===cur;
-    if(on){b.setAttribute("aria-current","true");b.scrollIntoView({inline:"center",block:"nearest"})}
-    else b.removeAttribute("aria-current");
+    if(b.dataset.t===cur){
+      b.setAttribute("aria-current","true");
+      chips.scrollLeft+=b.getBoundingClientRect().left-chips.getBoundingClientRect().left-(chips.clientWidth-b.offsetWidth)/2;
+    }else b.removeAttribute("aria-current");
   });
 }
 var tk=false;
-window.addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(function(){mark();tk=false})}});
+window.addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(function(){mark();tk=false})}},{passive:true});
 </script>
 </body>
 </html>
