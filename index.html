@@ -3,89 +3,147 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Carta</title>
+<title>Playa Azul | Carta</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b1f3a;--bg2:#122b4d;--ink:#ffffff;--muted:#b4c3d9;--accent:#8fb3e8;--line:rgba(143,179,232,.38);
---serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
-color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--navy:#0b2a5b;--navy2:#143a78;--sky:#7fa6dc;--ink:#0b2a5b;--muted:#4d6082;
+--marble:#f4f6f9;--wood:#4a2b14;
+--cinzel:"Cinzel",Georgia,"Times New Roman",serif;--serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box}
-html{background:var(--bg);scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--sans)}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-header{text-align:center;padding:48px 24px 32px;max-width:620px;margin:0 auto}
-.logo{width:104px;height:104px;margin:0 auto 18px;display:block}
-h1{font:600 clamp(2.2rem,10vw,3.4rem)/1.05 var(--serif);margin:0;letter-spacing:.02em}
-header p{font:italic 500 1.2rem var(--serif);color:var(--accent);margin:10px 0 0}
-.rule{width:56px;height:1px;background:var(--accent);margin:22px auto 0}
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.tabs{display:flex;gap:28px;overflow-x:auto;padding:0 24px;max-width:620px;margin:0 auto;scrollbar-width:none}
+html{background:var(--marble);scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+body{margin:0;color:var(--ink);font:400 16px/1.55 var(--sans);
+background-color:var(--marble);
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='700' height='700'%3E%3Cfilter id='m' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.005 0.009' numOctaves='5' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .30 0 0 0 0 .40 0 0 0 0 .58 -5 0 0 0 1.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' fill='%23f6f8fb'/%3E%3Crect width='100%25' height='100%25' filter='url(%23m)' opacity='.55'/%3E%3C/svg%3E")}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#2c190b;z-index:10}
+.wood{background-color:#5a3418;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='240'%3E%3Cfilter id='w' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.004 0.30' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .13 0 0 0 0 .06 0 0 0 0 .02 0 0 0 -1.5 1.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' fill='%236b4120'/%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");color:#fff}
+header{text-align:center;padding:40px 24px 34px;border-bottom:3px solid #c8d6ec}
+.logo{width:118px;height:118px;display:block;margin:0 auto 18px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+h1{font:600 clamp(2rem,10vw,3.1rem)/1.05 var(--cinzel);letter-spacing:.2em;margin:0;text-indent:.2em}
+header p{font:italic 500 1.25rem var(--serif);color:#d7e4f7;margin:12px 0 0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--navy);box-shadow:0 2px 10px rgba(11,42,91,.35)}
+.tabs{display:flex;gap:26px;overflow-x:auto;padding:0 24px;max-width:640px;margin:0 auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tab{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:var(--muted);font:500 .98rem var(--sans);padding:15px 0 13px;cursor:pointer}
-.tab[aria-current="true"]{color:var(--ink);border-bottom-color:var(--ink)}
-.tab:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-main{max-width:620px;margin:0 auto;padding:12px 24px 64px}
-section{padding-top:40px}
-h2{font:600 2rem/1.1 var(--serif);margin:0 0 6px;color:var(--accent)}
-.dish{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.tab{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:#b9cbe8;font:500 .95rem var(--sans);padding:15px 0 13px;cursor:pointer}
+.tab[aria-current="true"]{color:#fff;border-bottom-color:#fff}
+.tab:focus-visible{outline:2px solid #fff;outline-offset:2px}
+main{max-width:640px;margin:0 auto;padding:6px 24px 56px}
+section{padding-top:42px}
+h2{font:600 1.5rem/1.2 var(--cinzel);letter-spacing:.14em;margin:0 0 4px;color:var(--navy);text-transform:uppercase}
+.orn{display:block;width:90px;height:10px;margin:8px 0 6px}
+.dish{padding:17px 0;border-bottom:1px solid rgba(11,42,91,.14)}
 .dish:last-child{border-bottom:0}
-.dish img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;margin-bottom:14px;background:var(--bg2)}
+.dish img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px;margin-bottom:12px;background:#dfe7f3;border:1px solid rgba(11,42,91,.2)}
 .row{display:flex;align-items:baseline;gap:10px}
-h3{font:600 1.45rem/1.2 var(--serif);margin:0}
-.dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-4px);min-width:16px}
-.price{font:500 1.1rem var(--sans);color:var(--ink);white-space:nowrap}
-.dish p{margin:5px 0 0;color:var(--muted);font:italic 500 1.08rem/1.4 var(--serif);max-width:46ch}
-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 24px 48px}
+h3{font:600 1.4rem/1.2 var(--serif);margin:0;color:var(--navy)}
+.dots{flex:1;border-bottom:1px dotted rgba(11,42,91,.45);transform:translateY(-4px);min-width:14px}
+.price{font:500 1.05rem var(--sans);color:var(--navy);white-space:nowrap}
+.dish p{margin:4px 0 0;color:var(--muted);font:italic 500 1.06rem/1.4 var(--serif);max-width:46ch}
+footer{text-align:center;padding:28px 24px 36px;border-top:3px solid #c8d6ec;font-size:.88rem;color:#e6edf8}
+footer b{display:block;font:600 1rem var(--cinzel);letter-spacing:.2em;margin-bottom:6px}
 </style>
 </head>
 <body>
-<header>
+<header class="wood">
   <div id="logo"></div>
-  <h1 id="name"></h1><p id="tag"></p><div class="rule"></div>
+  <h1>PLAYA AZUL</h1>
+  <p>Cocina peruana, mar y brasa</p>
 </header>
 <nav aria-label="Categorías"><div class="tabs" id="tabs"></div></nav>
 <main id="menu"></main>
-<footer>Precios en soles. Consulta al personal por alergias.</footer>
+<footer class="wood"><b>PLAYA AZUL</b>Precios en soles. Consulta al personal por alergias.</footer>
 
 <script>
-var NAME="Tu Restaurante",TAGLINE="Parrillas y platos criollos";
-/* img: ruta de la foto, ej. "churrasco.jpg". Si queda vacío, el plato se muestra sin foto. */
+/* Cada plato: [nombre, descripción, precio] y, si quieres foto, un cuarto dato: "archivo.jpg" */
 var MENU=[
- {name:"Platos",items:[
-  {n:"Churrasco",d:"Corte de res a la plancha con guarnición.",p:28,img:""},
-  {n:"Lomo saltado",d:"Lomo fino al wok con cebolla y tomate, papas fritas y arroz.",p:30,img:""},
-  {n:"Pollo a la brasa",d:"Pollo al carbón con papas fritas y ensalada.",p:22,img:""},
-  {n:"Chaufa",d:"Arroz frito al wok al estilo chifa.",p:20,img:""},
-  {n:"Aeropuerto",d:"Arroz chaufa y tallarín saltado en un solo plato.",p:24,img:""}]},
+ {name:"Entradas y ceviches",items:[
+  ["Ceviche clásico","Pescado fresco del día, limón, ají limo, cebolla roja y camote.",42],
+  ["Ceviche mixto","Pescado y mariscos curados en leche de tigre.",48],
+  ["Tiradito","Láminas de pescado en crema de ají amarillo.",40],
+  ["Leche de tigre","Copa de jugo de ceviche con trozos de pescado.",22],
+  ["Causa limeña","Papa amarilla prensada rellena de pollo, palta y mayonesa.",26],
+  ["Papa a la huancaína","Papa sancochada en crema de ají amarillo y queso.",22],
+  ["Choritos a la chalaca","Choros frescos con cebolla, tomate, choclo y limón.",30],
+  ["Papa rellena","Papa frita rellena de carne sazonada y huevo.",18]]},
+ {name:"Del mar",items:[
+  ["Jalea mixta","Pescado y mariscos fritos con yuca, salsa criolla y tártara.",58],
+  ["Chicharrón de pescado","Trozos de pescado crocantes con yuca y salsa criolla.",38],
+  ["Arroz con mariscos","Arroz meloso con mariscos y ají panca.",44],
+  ["Parihuela","Sopa marina concentrada con pescado y mariscos.",52],
+  ["Sudado de pescado","Filete cocido al vapor con tomate, cebolla y ají.",40],
+  ["Pescado a lo macho","Filete bañado en salsa cremosa de mariscos.",54],
+  ["Tacu tacu con mariscos","Arroz y frejol dorados con salsa de mariscos.",46],
+  ["Chupe de camarones","Sopa cremosa con camarones, huevo, queso y choclo.",50],
+  ["Pulpo al olivo","Láminas de pulpo en crema de aceituna.",42],
+  ["Pescado frito entero","Pescado entero crocante con arroz, yuca y ensalada.",45]]},
+ {name:"Platos criollos",items:[
+  ["Lomo saltado","Lomo fino al wok con cebolla y tomate, papas fritas y arroz.",32],
+  ["Ají de gallina","Pollo deshilachado en crema de ají amarillo, con arroz y papa.",28],
+  ["Arroz con pato","Arroz al culantro con pato guisado en chicha y cerveza negra.",34],
+  ["Seco de res","Res guisada en culantro con frejoles y arroz.",30],
+  ["Tallarines verdes con bistec","Pasta en salsa de albahaca y espinaca con bistec.",30],
+  ["Cau cau","Guiso de mondongo con papa, ají amarillo y hierbabuena.",26],
+  ["Carapulcra","Guiso de papa seca con maní y especias, con arroz.",28],
+  ["Rocoto relleno","Rocoto relleno de carne, queso y especias al horno.",26],
+  ["Adobo arequipeño","Cerdo marinado en chicha y ají panca.",30],
+  ["Cabrito a la norteña","Cabrito guisado en chicha de jora, con frejoles y arroz.",38]]},
+ {name:"Parrillas y brasas",items:[
+  ["Churrasco","Corte de res a la plancha con guarnición.",30],
+  ["Pollo a la brasa","Cuarto de pollo al carbón con papas fritas y ensalada.",22],
+  ["Anticuchos","Brochetas de corazón de res con papa y choclo.",28],
+  ["Lomo a lo pobre","Lomo con huevo frito, plátano frito, arroz y papas.",34],
+  ["Parrilla mixta","Res, pollo, chorizo y anticucho con guarniciones.",62]]},
+ {name:"Chifa",items:[
+  ["Chaufa","Arroz frito al wok al estilo chifa.",22],
+  ["Aeropuerto","Arroz chaufa y tallarín saltado en un solo plato.",26],
+  ["Tallarín saltado","Fideos al wok con verduras y carne.",28],
+  ["Kam lu wantán","Wantán frito con pollo y salsa agridulce.",30],
+  ["Pollo tipakay","Pollo crocante en salsa agridulce con arroz.",28]]},
+ {name:"Postres",items:[
+  ["Suspiro limeño","Manjar blanco con merengue al oporto.",14],
+  ["Mazamorra morada","Postre de maíz morado con frutas y canela.",10],
+  ["Arroz con leche","Arroz cremoso con canela y vainilla.",10],
+  ["Picarones","Buñuelos de camote y zapallo con miel de chancaca.",14],
+  ["Crema volteada","Flan casero con caramelo.",12],
+  ["Turrón de Doña Pepa","Turrón con miel de chancaca y grageas.",12],
+  ["Alfajores","Galletas rellenas de manjar blanco.",8]]},
  {name:"Bebidas",items:[
-  {n:"Chicha morada",d:"Maíz morado, piña, canela y clavo.",p:8,img:""},
-  {n:"Limonada",d:"Limón recién exprimido.",p:8,img:""},
-  {n:"Cebada",d:"Refresco tradicional de cebada.",p:7,img:""},
-  {n:"Gaseosas",d:"Consulta sabores y tamaños.",p:5,img:""}]}
+  ["Chicha morada","Maíz morado, piña, canela y clavo.",9],
+  ["Limonada","Limón recién exprimido.",9],
+  ["Cebada","Refresco tradicional de cebada.",8],
+  ["Maracuyá","Jugo natural de maracuyá.",10],
+  ["Gaseosas","Consulta sabores y tamaños.",6],
+  ["Agua mineral","Con o sin gas.",5],
+  ["Pisco sour","Pisco, limón, jarabe y clara de huevo.",28],
+  ["Chilcano","Pisco, ginger ale y limón.",26],
+  ["Cerveza","Consulta marcas disponibles.",12]]}
 ];
 function el(t,c,x){var o=document.createElement(t);if(c)o.className=c;if(x!=null)o.textContent=x;return o}
-var ini=NAME.split(/\s+/).filter(Boolean).slice(0,2).map(function(w){return w.charAt(0).toUpperCase()}).join("");
 document.getElementById("logo").innerHTML=
-'<svg class="logo" viewBox="0 0 104 104" role="img" aria-label="Logo de '+NAME.replace(/"/g,"")+'">'+
-'<circle cx="52" cy="52" r="49" fill="none" stroke="#ffffff" stroke-width="1.6"/>'+
-'<circle cx="52" cy="52" r="43" fill="none" stroke="#8fb3e8" stroke-width="1"/>'+
-'<text x="52" y="63" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-size="36" font-weight="600" fill="#ffffff" letter-spacing="1">'+ini+'</text>'+
-'<path d="M30 76h44" stroke="#8fb3e8" stroke-width="1"/></svg>';
-document.title=NAME+" | Carta";
-document.getElementById("name").textContent=NAME;
-document.getElementById("tag").textContent=TAGLINE;
+'<svg class="logo" viewBox="0 0 120 120" role="img" aria-label="Logo de Playa Azul">'+
+'<circle cx="60" cy="60" r="57" fill="#ffffff" stroke="#0b2a5b" stroke-width="3"/>'+
+'<circle cx="60" cy="60" r="50" fill="none" stroke="#7fa6dc" stroke-width="1.2"/>'+
+'<path d="M17 66C33 49 58 43 80 50C88 52 96 58 104 53L99 66C101 74 105 80 109 87C99 85 91 81 85 77C70 81 52 83 35 79C27 77 21 72 17 66Z" fill="#0b2a5b"/>'+
+'<path d="M56 48L65 25C69 36 73 43 78 50Z" fill="#0b2a5b"/>'+
+'<path d="M62 76L56 90L74 78Z" fill="#0b2a5b"/>'+
+'<circle cx="32" cy="63" r="2.4" fill="#fff"/>'+
+'<path d="M44 59q3 5 0 10M50 58q3 5 0 11M56 58q3 5 0 11" stroke="#7fa6dc" stroke-width="1.4" fill="none" stroke-linecap="round"/>'+
+'<path d="M24 98q8-6 16 0t16 0t16 0t16 0" stroke="#7fa6dc" stroke-width="2.2" fill="none" stroke-linecap="round"/>'+
+'</svg>';
+var ORN='<svg class="orn" viewBox="0 0 90 10" aria-hidden="true"><path d="M0 5h34M56 5h34" stroke="#0b2a5b" stroke-width="1" opacity=".5"/><path d="M45 0l5 5-5 5-5-5z" fill="#0b2a5b"/></svg>';
 var menu=document.getElementById("menu"),tabs=document.getElementById("tabs");
 MENU.forEach(function(cat,i){
   var s=el("section");s.id="cat"+i;s.appendChild(el("h2",null,cat.name));
+  s.insertAdjacentHTML("beforeend",ORN);
   cat.items.forEach(function(it){
     var d=el("article","dish");
-    if(it.img){var im=el("img");im.src=it.img;im.alt=it.n;im.loading="lazy";im.onerror=function(){im.remove()};d.appendChild(im)}
+    if(it[3]){var im=el("img");im.src=it[3];im.alt=it[0];im.loading="lazy";im.onerror=function(){im.remove()};d.appendChild(im)}
     var r=el("div","row");
-    r.appendChild(el("h3",null,it.n));r.appendChild(el("span","dots"));
-    r.appendChild(el("span","price","S/ "+it.p));
-    d.appendChild(r);d.appendChild(el("p",null,it.d));s.appendChild(d);
+    r.appendChild(el("h3",null,it[0]));r.appendChild(el("span","dots"));
+    r.appendChild(el("span","price","S/ "+it[2]));
+    d.appendChild(r);d.appendChild(el("p",null,it[1]));s.appendChild(d);
   });
   menu.appendChild(s);
   var b=el("button","tab",cat.name);b.type="button";b.dataset.t=s.id;
@@ -110,4 +168,4 @@ var tk=false;
 window.addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(function(){mark();tk=false})}},{passive:true});
 </script>
 </body>
-</html>
+  </html>
